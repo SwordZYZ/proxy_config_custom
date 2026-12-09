@@ -1,0 +1,7 @@
+# NAME: WorkBuddyGlobal
+# WorkBuddy and CodeBuddy (international). Suggested policy: LLM.
+DOMAIN-SUFFIX,workbuddy.ai
+DOMAIN-SUFFIX,codebuddy.ai
+# Connector OAuth redirect allowlist; staging, not a confirmed production endpoint.
+# https://open.workbuddy.cn/docs/connector
+DOMAIN,staging-codebuddy.tencent.com
